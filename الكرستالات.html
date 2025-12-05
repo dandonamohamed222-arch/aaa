@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes bounce-slow {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-15px);
+      }
+    }
+    
+    .animate-bounce-slow {
+      animation: bounce-slow 2s infinite;
+    }
+    body{
+      background: linear-gradient(135deg, #F9F5F0 0%, #F0E6D6 100%);
+    }
+    </style>
+</head>
+<body class="bg-orange-200  text-white dark:text-gray-200 transition duration-500  " >
+  
+
+  <!-- العنوان -->
+  <div class="flex items-center justify-center mb-12">
+    <div class="text-5xl font-extrabold text-center animate-pulse">
+      <span class="bg-clip-text text-transparent bg-gradient-to-r from-amber-900 to-amber-800">
+        Crystals List
+      </span>
+    </div>
+  </div>
+  
+
+<!-- شبكة الكروت -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 px-6 mb-16">
+
+  <!-- ========= START SINGLE CARD ========= -->
+  <div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+    <!-- مكان الصورة -->
+    <div class="relative overflow-hidden rounded-xl">
+      <div class="w-full h-64 bg-[#5b3d2e] flex justify-center items-center">
+        <img src="hup/image/1.jpg" alt="Amethyst" class="w-full h-full object-cover rounded-lg">
+      </div>
+    </div>
+  
+    <!-- محتوى الكرت -->
+    <h3 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Amethyst</h3>
+    <p class="mt-2 text-[#5b3d2e]">
+      Amethyst is more than a beautiful purple gemstone — it is a geological story written in quartz crystals, hydrothermal fluids, volcanic cavities, and iron impurities more than a beautiful purple geological story written in quartz crystals.
+    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$90</p>
+  
+    <!-- زر التفاصيل -->
+    <a href="Amethyst.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+  <!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- مكان الصورة -->
+  <div class="relative overflow-hidden rounded-xl">
+    <div class="w-full h-64 bg-[#5b3d2e] flex justify-center items-center">
+      <img src="hup/image/2.jpg" alt="Clear Quartz" class="w-full h-full object-cover rounded-lg">
+    </div>
+  </div>
+
+  <!-- محتوى الكرت -->
+  <h3 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Clear Quartz</h3>
+  <p class="mt-2 text-[#5b3d2e]">
+    Clear Quartz is a pure, transparent quartz famous for forming large, well-shaped crystals in hydrothermal veins and pegmatites transparent quartz famous for forming largewell-shaped crystals in hydrothermal veins and pegmatites transparent.
+  </p>
+  <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$100</p>
+
+  <!-- زر التفاصيل -->
+  <a href="Clear Quartz.html">
+    <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+      Details
+    </button>
+  </a>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/3.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Rose Quartz</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Rose Quartz – Rose Quartz shows soft pink color from microscopic mineral inclusions and is commonly found in pegmatite deposits    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$700</p>
+    <a href="Rose Quartz.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/4.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Citrine</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Citrine – Citrine is yellow-to-golden quartz formed when amethyst or smoky quartz is heat-treated naturally or artificially.    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$100</p>
+    <a href="Citrine.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/5.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Smoky Quartz</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Smoky Quartz – Smoky Quartz ranges from light brown to nearly black, colored by natural radiation acting on aluminum impurities    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$200</p>
+    <a href="Smoky Quartz.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/6.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Lapis Lazuli</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Lapis Lazuli – Lapis Lazuli is a deep-blue metamorphic rock containing lazurite, pyrite flecks, and calcite—valued since antiquity.    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$300</p>
+    <a href="Lapis Lazuli.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/7.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Selenite</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Selenite – Selenite is a clear, fibrous form of gypsum that peels into thin sheets and forms in evaporative sedimentary environments.    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$400</p>
+    <a href="selenite.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/8.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Hematite</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Hematite – Hematite is an iron-oxide mineral with a metallic luster and reddish streak, often forming in banded iron formations    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$360</p>
+    <a href="Hematite.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/9.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Tiger's Eye</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Tiger's Eye – Tiger’s Eye shows chatoyant (cat’s-eye) bands from fibrous crocidolite replaced by silica, giving golden-brown stripes    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$290</p>
+    <a href="Tiger’s Eye.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/10.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Aventurine</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Aventurine – Aventurine is a green quartz with sparkling aventurescence caused by tiny mica or hematite platelets    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$10</p>
+    <a href="Aventurine.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/11.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Moonstone</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Moonstone – Moonstone displays a soft adularescence (blue-white sheen) from light scattering in stacked feldspar layers    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$10</p>
+    <a href="Moonstone.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/12.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Fluorite</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Fluorite – Fluorite forms in cubic crystals with vivid color zoning—common in hydrothermal veins with lead and silver ores    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$590</p>
+    <a href="Fluorite.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/13.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Garnet</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Garnet – Garnet is a group of silicate minerals found in metamorphic rocks, prized for deep red gem-quality crystals    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$230</p>
+    <a href="Garnet.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/14.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Peridot</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Peridot – Peridot (olivine) is an olive-green gem that forms in the mantle and appears in basaltic lava and some meteorites.    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$123</p>
+    <a href="Peridot.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/15.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Turquoise</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Turquoise – Turquoise is an opaque hydrated phosphate prized for its robin’s-egg blue color and forms in arid, copper-bearing regions    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$200</p>
+    <a href="Turquoise.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/16.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Malachite</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Malachite – Malachite is a vivid green copper carbonate that forms botryoidal layers and banded patterns in oxidized copper deposits.    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$240</p>
+    <a href="Malachite.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/17.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Obsidian</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Obsidian – Obsidian is volcanic glass produced by rapid cooling of felsic lava, often jet-black or patterned (snowflake, sheen)    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$350</p>
+    <a href="Obsidian.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/18.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Aquamarine</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Aquamarine – Aquamarine is a blue-to-blue-green variety of beryl formed in pegmatites, valued for its clarity and sea-like color.    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$400</p>
+    <a href="Aquamarine.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+<!-- ========= START SINGLE CARD ========= -->
+<div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+  <!-- صورة الكريستال -->
+  <img src="hup/image/19.jpg" alt="Crystal Image" class="w-full h-[200px] md:h-[250px] lg:h-[300px] object-cover rounded-lg">
+
+  <!-- محتوى الكرت -->
+  <div class="mt-3">
+    <h2 class="font-bold text-[clamp(16px,2vw,22px)] text-amber-900">Pyrite</h2>
+    <p class="text-[#8b5e3c] text-[clamp(14px,1.6vw,18px)] mt-1">
+
+      Pyrite – Pyrite, “fool’s gold,” is an iron sulfide with metallic luster and brassy color forming cubic crystals in hydrothermal veins    </p>
+    <p class="text-[#7c4b2f] font-bold text-[clamp(16px,1.8vw,22px)] mt-3">$109</p>
+    <a href="Pyrite.html">
+      <button class="w-full mt-4 bg-[#7c4b2f] hover:bg-[#a87c63] text-white py-2 rounded-lg text-[clamp(14px,1.8vw,18px)] transition">
+        Details
+      </button>
+    </a>
+  </div>
+</div>
+<!-- ========= END SINGLE CARD ========= -->
+
+</div>
+
+</body>
+</html>
